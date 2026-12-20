@@ -1,0 +1,17 @@
+.gradle/
+**/build/
+.kotlin/
+local.properties
+keystore.properties
+*.jks
+*.keystore
+dist/*
+!dist/Relay-0.20.7.apk
+!dist/SHA256SUMS
+captures/
+.idea/
+*.iml
+.DS_Store
+*.db
+*.db-*
+*.b64

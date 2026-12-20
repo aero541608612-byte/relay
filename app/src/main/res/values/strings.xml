@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Relay</string>
+    <string name="chan_name">Relay 后台连接</string>
+    <string name="chan_desc">维持加密消息通道</string>
+</resources>
